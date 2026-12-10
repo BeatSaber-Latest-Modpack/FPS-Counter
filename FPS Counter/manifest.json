@@ -5,8 +5,8 @@
 	"icon": "FPS_Counter.Resources.Icon.png",
 	"description": "A Beat Saber mod to show your fps in-game.",
 	"author": "Eris",
-	"gameVersion": "1.46.0",
-	"version": "3.1.5",
+	"gameVersion": "1.47.0",
+	"version": "3.1.4+modpack.1",
 	"dependsOn": {
 		"BSIPA": "^4.3.5",
 		"BeatSaberMarkupLanguage": "^1.14.2",
